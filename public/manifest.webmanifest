@@ -1,0 +1,15 @@
+{
+  "name": "Trần Đại Nguyên — CV & Portfolio",
+  "short_name": "ĐN CV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "/assets/avatar.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
