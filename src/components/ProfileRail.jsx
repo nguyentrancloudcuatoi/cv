@@ -4,7 +4,6 @@ import {
   Phone,
   Github,
   Facebook,
-  Globe,
   MapPin,
   Copy,
   Check,
@@ -126,16 +125,6 @@ export default function ProfileRail({ lang }) {
           >
             <Github size={15} />
             <span>{profile.githubHandle}</span>
-          </a>
-
-          <a
-            href={profile.googleSiteUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="contact-row contact-link"
-          >
-            <Globe size={15} />
-            <span>Google Sites Portfolio</span>
           </a>
 
           <div className="contact-row static">

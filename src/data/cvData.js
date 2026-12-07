@@ -13,7 +13,6 @@ export const profile = {
   facebookHandle: "fb.com/dainguyen.2502",
   githubUrl: "https://github.com/nguyentrancloudcuatoi",
   githubHandle: "github.com/nguyentrancloudcuatoi",
-  googleSiteUrl: "https://sites.google.com/view/trandainguyen-lhu/trang-ch%E1%BB%A7",
   addressVi: "41/19 KP4, P. Trung Dũng, Biên Hòa, Đồng Nai",
   addressEn: "41/19 Qtr 4, Trung Dung, Bien Hoa, Dong Nai",
   avatar: "/assets/avatar.webp",
