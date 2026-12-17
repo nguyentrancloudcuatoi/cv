@@ -1,6 +1,10 @@
 export const profile = {
   name: "Trần Đại Nguyên",
   monogram: "TĐN",
+  roleTitleVi: "Sinh viên CNTT · Định hướng DevOps / Systems",
+  roleTitleEn: "IT Senior · Aspiring DevOps / Systems",
+  subRoleVi: "CTV Khoa CNTT (NV0001302) · Thực tập sinh Lab T&A",
+  subRoleEn: "IT Faculty Collaborator (NV0001302) · Lab T&A Intern",
   studentId: "123000194",
   staffId: "NV0001302",
   className: "23CT112",
@@ -20,12 +24,12 @@ export const profile = {
   universityEn: "Lac Hong University (LHU)",
   partnerVi: "Hợp tác Arizona State University (ASU)",
   partnerEn: "Powered by Arizona State University (ASU)",
-  majorVi: "Công nghệ Thông tin · Niên khóa 2023–2027",
+  majorVi: "Công nghệ Thông tin · Khóa 2023–2027",
   majorEn: "Information Technology · Cohort 2023–2027",
-  summaryVi:
-    "Sinh viên năm cuối CNTT (GPA 8.27/10), Cộng tác viên Khoa CNTT (NV0001302) và thực tập sinh Lab T&A. Phát triển sản phẩm Web, Mobile App & AI (50+ repos Public/Private), đạt nhiều giải Hackathon và có kinh nghiệm điều phối sự kiện lớn.",
-  summaryEn:
-    "IT senior (GPA 8.27/10), Faculty of IT Collaborator (NV0001302) & Lab T&A Intern. Built Web, Mobile & AI products (50+ Public/Private repos), won Hackathon prizes, and coordinated major events."
+  objectiveVi:
+    "Sinh viên năm cuối ngành Công nghệ Thông tin tại ĐH Lạc Hồng (GPA 8.27/10), hiện là Cộng tác viên Khoa CNTT (NV0001302) và Thực tập sinh tại Lab T&A. Có nền tảng lập trình Web, Mobile App & API (50+ repositories Public/Private trên GitHub) cùng kinh nghiệm hỗ trợ kỹ thuật và vận hành sự kiện thực tế. Mong muốn ứng tuyển vị trí Thực tập sinh / Fresher DevOps hoặc Systems để trau dồi về triển khai, tự động hóa và vận hành hệ thống.",
+  objectiveEn:
+    "IT Senior at Lac Hong University (GPA 8.27/10), currently working as a Faculty of IT Collaborator (NV0001302) and R&D Intern at Lab T&A. Experienced in building Web, Mobile & API applications (50+ Public/Private GitHub repositories) alongside hands-on technical event support. Seeking a DevOps / Systems Intern or Fresher role to grow in deployment, automation, and system operations."
 };
 
 export const certificates = {
@@ -38,7 +42,7 @@ export const certificates = {
     catEn: "Award",
     titleVi: "Bằng khen Giải Nhì — Hackathon TP. Đồng Nai 2026",
     titleEn: "2nd Prize — Dong Nai Youth Hackathon 2026",
-    shortVi: "Bằng khen Giải Nhì 2026",
+    shortVi: "Giải Nhì Hackathon 2026",
     shortEn: "2nd Prize 2026",
     metaVi: "BCH Đoàn TNCS HCM TP. Đồng Nai · Đội LH - Namba · 26/11/2026",
     metaEn: "Dong Nai City Youth Union · Team LH - Namba · Nov 26, 2026"
@@ -52,7 +56,7 @@ export const certificates = {
     catEn: "Competition",
     titleVi: "Chứng nhận Chung kết Dong Nai Youth Hackathon 2026",
     titleEn: "Finalist — Dong Nai Youth Hackathon 2026",
-    shortVi: "Chứng nhận Chung kết",
+    shortVi: "Chung kết Hackathon 2026",
     shortEn: "Finalist Cert",
     metaVi: "Vòng chung kết 24–26/11/2026 · Thành đoàn Đồng Nai",
     metaEn: "Final Round Nov 24–26, 2026 · Dong Nai City Youth Union"
@@ -80,7 +84,7 @@ export const certificates = {
     catEn: "Award",
     titleVi: "Giải Ba — Hackathon tỉnh Đồng Nai 2024 (Tỉnh đoàn)",
     titleEn: "3rd Prize — Dong Nai Hackathon 2024 (Provincial Youth Union)",
-    shortVi: "Giải Ba (Tỉnh đoàn)",
+    shortVi: "Giải Ba Hackathon 2024",
     shortEn: "3rd Prize (Union)",
     metaVi: "Ban Thường vụ Tỉnh đoàn Đồng Nai · Số 175-QĐ/TĐTN-BPT · 15/11/2024",
     metaEn: "Dong Nai Provincial Youth Union · No. 175 · Nov 15, 2024"
@@ -108,7 +112,7 @@ export const certificates = {
     catEn: "Competition",
     titleVi: "Chứng nhận Tham gia Hackathon Đồng Nai 2024",
     titleEn: "Participant — Dong Nai Hackathon 2024",
-    shortVi: "Chứng nhận Tham gia",
+    shortVi: "Tham gia Hackathon 2024",
     shortEn: "Participant Cert",
     metaVi: "Ban Thường vụ Tỉnh đoàn Đồng Nai · 15/11/2024",
     metaEn: "Dong Nai Provincial Youth Union · Nov 15, 2024"
@@ -356,12 +360,12 @@ export const experiences = [
     orgVi: "Trường Đại học Lạc Hồng",
     orgEn: "Lac Hong University",
     bulletsVi: [
-      "Tiếp nhận chính thức vai trò CTV Khoa CNTT (Mã NV: NV0001302).",
-      "Phát triển hệ thống sự kiện/truyền thông khoa (EventFlow, Multimedia, Checkin) và điều phối cuộc thi học thuật."
+      "Tiếp nhận chính thức vai trò CTV Khoa CNTT (Mã nhân viên: NV0001302).",
+      "Phát triển hệ thống phục vụ sự kiện và truyền thông khoa (EventFlow, Multimedia, Checkin) và điều phối cuộc thi học thuật."
     ],
     bulletsEn: [
       "Officially appointed Faculty of IT Collaborator (Staff ID: NV0001302).",
-      "Built faculty event/media platforms (EventFlow, Multimedia, Checkin) and coordinated academic contests."
+      "Developed faculty event and media tools (EventFlow, Multimedia, Checkin) and assisted in coordinating academic contests."
     ],
     proofIds: ["commSkills", "communityAward"]
   },
@@ -377,35 +381,14 @@ export const experiences = [
     orgVi: "Lab T&A (304) · Đại học Lạc Hồng",
     orgEn: "Lab T&A (304) · Lac Hong University",
     bulletsVi: [
-      "Phát triển sản phẩm AI, Web & Mobile; thi đấu Hackathon & VietFuture 2025.",
-      "Tham gia Sự kiện Chuyển đổi số tỉnh Đồng Nai và chương trình ASU EPICS."
+      "Tham gia phát triển sản phẩm AI, Web & Mobile; thi đấu các cuộc thi Hackathon & VietFuture 2025.",
+      "Tham gia Sự kiện Chuyển đổi số tỉnh Đồng Nai và hoàn thành chương trình ASU EPICS."
     ],
     bulletsEn: [
-      "Developed AI, Web & Mobile products; competed in Hackathons & VietFuture 2025.",
+      "Built AI, Web & Mobile products; competed in Hackathons & VietFuture 2025.",
       "Attended Dong Nai Digital Transformation Event and completed ASU EPICS."
     ],
     proofIds: ["epics26", "epics24"]
-  },
-  {
-    id: "talks-english",
-    active: false,
-    badgeVi: "Part-time",
-    badgeEn: "Part-time",
-    periodVi: "12/2023 – 05/2024",
-    periodEn: "12/2023 – 05/2024",
-    roleVi: "Quản lý lớp học Zoom & Hỗ trợ Giáo viên Tiếng Anh",
-    roleEn: "Zoom Classroom Manager & Teaching Assistant",
-    orgVi: "Talks English",
-    orgEn: "Talks English",
-    bulletsVi: [
-      "Vận hành phòng học trực tuyến qua Zoom, kiểm soát điểm danh và xử lý kỹ thuật A/V.",
-      "Hỗ trợ giáo viên tiếng Anh chia nhóm tương tác và theo dõi tiến độ học viên."
-    ],
-    bulletsEn: [
-      "Operated live Zoom classrooms, tracked attendance, and resolved A/V issues.",
-      "Assisted English instructors with breakout activities and student progress."
-    ],
-    proofIds: []
   },
   {
     id: "events",
@@ -419,16 +402,37 @@ export const experiences = [
     orgVi: "Phường Trấn Biên · RoboG · Algorand Blockchain",
     orgEn: "Tran Bien Ward · RoboG · Algorand Blockchain",
     bulletsVi: [
-      "Countdown Trấn Biên 2026: Tổ Kỹ thuật sân khấu nghệ thuật & pháo hoa đường ven sông Đồng Nai.",
-      "RoboG 2024 (Cấp Tỉnh & Quốc Gia): Kỹ thuật và Trọng tài chấm thi trực tiếp.",
+      "Countdown Trấn Biên 2026: Tham gia Tổ Kỹ thuật sân khấu nghệ thuật & pháo hoa đường ven sông Đồng Nai.",
+      "RoboG 2024 (Cấp Tỉnh & Quốc Gia): Hỗ trợ kỹ thuật và làm Trọng tài chấm thi trực tiếp.",
       "Sự kiện Algorand Blockchain: Điều phối vận hành và thiết kế banner, poster, huy chương."
     ],
     bulletsEn: [
       "Tran Bien Countdown 2026: Stage Technical Crew at Dong Nai Riverside.",
       "RoboG 2024 (Provincial & National): Technical support & Competition Referee.",
-      "Algorand Blockchain Event: Event operations & visual design (banners, medals, posters)."
+      "Algorand Blockchain Event: Event coordination & visual design (banners, medals, posters)."
     ],
     proofIds: ["countdownBadge"]
+  },
+  {
+    id: "talks-english",
+    active: false,
+    badgeVi: "Part-time",
+    badgeEn: "Part-time",
+    periodVi: "12/2023 – 05/2024",
+    periodEn: "12/2023 – 05/2024",
+    roleVi: "Quản lý lớp học Zoom & Hỗ trợ Giáo viên Tiếng Anh",
+    roleEn: "Zoom Classroom Manager & Teaching Assistant",
+    orgVi: "Talks English",
+    orgEn: "Talks English",
+    bulletsVi: [
+      "Vận hành phòng học trực tuyến qua Zoom, kiểm soát điểm danh và xử lý sự cố kỹ thuật A/V.",
+      "Hỗ trợ giáo viên tiếng Anh chia nhóm tương tác và theo dõi tiến độ học viên."
+    ],
+    bulletsEn: [
+      "Operated live Zoom classrooms, tracked attendance, and resolved A/V issues.",
+      "Assisted English instructors with breakout activities and student progress."
+    ],
+    proofIds: []
   }
 ];
 
@@ -503,43 +507,55 @@ export const awards = [
 
 export const projects = [
   {
+    id: "eventflow",
     title: "EventFlow & SubmissionCheckSystem",
     isPrivate: true,
     categoryVi: "Event System · Private",
     categoryEn: "Event System · Private",
     url: null,
-    descVi: "Hệ thống quản lý sự kiện, check-in và kiểm tra bài nộp cuộc thi (kèm EventManagementSystem, Checkin, Multimedia).",
-    descEn: "Event management, check-in, and contest submission verification suite (with EventManagementSystem, Checkin, Multimedia).",
+    descVi:
+      "Hệ thống quản lý sự kiện, check-in và kiểm tra bài nộp cuộc thi (cùng EventManagementSystem, Checkin, Multimedia).",
+    descEn:
+      "Event management, check-in, and contest submission check tools (alongside EventManagementSystem, Checkin, Multimedia).",
     tags: ["TypeScript", "JavaScript", "Pug"]
   },
   {
-    title: "AI Scam Detect & IELTS / TOEIC",
-    isPrivate: true,
-    categoryVi: "AI & EdTech · Private",
-    categoryEn: "AI & EdTech · Private",
-    url: null,
-    descVi: "Phát hiện lừa đảo AI (aiscam, scamdetect), trợ lý luyện thi (IELTS-Master-Bot, toeicandietls) và quản lý thực tập (internsync).",
-    descEn: "AI scam detection (aiscam, scamdetect), language prep bots (IELTS-Master-Bot, toeicandietls), and internsync.",
-    tags: ["TypeScript", "JavaScript", "Python"]
-  },
-  {
+    id: "lms-ai",
     title: "LMS — System AI",
     isPrivate: false,
     categoryVi: "Web Fullstack · Public",
     categoryEn: "Fullstack Web · Public",
     url: "https://github.com/nguyentrancloudcuatoi/LMS",
-    descVi: "Hệ thống quản lý học tập tích hợp Gemini/OpenAI, thống kê Chart.js, JWT và đọc tài liệu PDF/DOCX.",
-    descEn: "Learning Management System with Gemini/OpenAI APIs, Chart.js analytics, JWT, and PDF/DOCX parsing.",
-    tags: ["Next.js", "MongoDB", "Gemini AI"]
+    descVi:
+      "Hệ thống quản lý học tập tích hợp Gemini/OpenAI API, thống kê Chart.js, xác thực JWT và đọc tài liệu PDF/DOCX.",
+    descEn:
+      "Learning Management System with Gemini/OpenAI APIs, Chart.js analytics, JWT auth, and PDF/DOCX parsing.",
+    tags: ["Next.js", "MongoDB", "JWT", "Gemini AI"]
   },
   {
+    id: "scam-edtech",
+    title: "AI Scam Detect & IELTS / TOEIC",
+    isPrivate: true,
+    categoryVi: "AI & EdTech · Private",
+    categoryEn: "AI & EdTech · Private",
+    url: null,
+    descVi:
+      "Ứng dụng phát hiện lừa đảo AI (aiscam, scamdetect), trợ lý luyện thi (IELTS-Master-Bot, toeicandietls) và quản lý thực tập (internsync).",
+    descEn:
+      "AI scam detection (aiscam, scamdetect), language prep bots (IELTS-Master-Bot, toeicandietls), and internship tracker (internsync).",
+    tags: ["TypeScript", "JavaScript", "Python"]
+  },
+  {
+    id: "gymtechx",
     title: "GymTechX & MyNotesApp",
     isPrivate: false,
-    categoryVi: "Mobile App · Public",
-    categoryEn: "Mobile App · Public",
+    categoryVi: "Mobile & Backend · Public",
+    categoryEn: "Mobile & Backend · Public",
     url: "https://github.com/nguyentrancloudcuatoi/GymTechX",
-    descVi: "Ứng dụng di động React Native/Expo (Camera, Video/AV, Expo Router, AsyncStorage) cùng các hệ thống Backend C# (shop36, Back_end_ck).",
-    descEn: "React Native/Expo mobile apps (Camera, Video/AV, Expo Router, AsyncStorage) alongside C# backend services (shop36, Back_end_ck).",
+    descVi:
+      "Ứng dụng di động React Native/Expo (Camera, Video/AV, Expo Router, AsyncStorage) cùng các hệ thống Backend C# (shop36, Back_end_ck).",
+    descEn:
+      "React Native/Expo mobile apps (Camera, Video/AV, Expo Router, AsyncStorage) alongside C# backend APIs (shop36, Back_end_ck).",
     tags: ["React Native", "TypeScript", "C#"]
   }
 ];
@@ -547,18 +563,39 @@ export const projects = [
 export const skillGroups = [
   {
     id: "dev",
-    titleVi: "Lập trình & Công nghệ",
-    titleEn: "Tech Stack",
-    items: [
+    titleVi: "Lập trình & Công cụ",
+    titleEn: "Tech Stack & Tools",
+    itemsVi: [
+      "Git & GitHub (50+ repos)",
+      "Triển khai Web (Vercel)",
       "TypeScript / JavaScript",
       "React / Next.js",
       "React Native (Expo)",
       "Python (Analytics & Apps)",
       "C# (Backend / Web API)",
-      "HTML5 / CSS3 / Pug",
       "MongoDB",
+      "HTML5 / CSS3 / Pug",
+      "Gemini / OpenAI API",
+      "Antigravity",
+      "Trae.ai",
+      "Cursor",
+      "Copilot"
+    ],
+    itemsEn: [
       "Git & GitHub (50+ repos)",
-      "Gemini / OpenAI API"
+      "Web Deployment (Vercel)",
+      "TypeScript / JavaScript",
+      "React / Next.js",
+      "React Native (Expo)",
+      "Python (Analytics & Apps)",
+      "C# (Backend / Web API)",
+      "MongoDB",
+      "HTML5 / CSS3 / Pug",
+      "Gemini / OpenAI API",
+      "Antigravity",
+      "Trae.ai",
+      "Cursor",
+      "Copilot"
     ],
     proofIds: ["pythonAsu", "asuBadge24", "asuBadge23"]
   },
@@ -566,19 +603,27 @@ export const skillGroups = [
     id: "mos",
     titleVi: "Tin học văn phòng (MOS)",
     titleEn: "Microsoft Office Specialist",
-    items: ["MOS Word 2013", "MOS Excel 2013", "MOS PowerPoint 2013"],
+    itemsVi: ["MOS Word 2013", "MOS Excel 2013", "MOS PowerPoint 2013"],
+    itemsEn: ["MOS Word 2013", "MOS Excel 2013", "MOS PowerPoint 2013"],
     proofIds: ["mosWord", "mosExcel", "mosPpt"]
   },
   {
     id: "lang-soft",
     titleVi: "Ngoại ngữ & Kỹ năng mềm",
     titleEn: "Languages & Soft Skills",
-    items: [
+    itemsVi: [
       "Tiếng Nhật giao tiếp (180h · 7.00)",
-      "Tiếng Anh (Talks English / ASU)",
+      "Vận hành kỹ thuật sự kiện",
       "Khởi nghiệp & Thuyết trình",
-      "Giải quyết vấn đề & CV",
+      "Giải quyết vấn đề & Viết CV",
       "Kỹ năng Truyền thông"
+    ],
+    itemsEn: [
+      "Basic Japanese (180 hrs · 7.00)",
+      "Event Technical Operations",
+      "Startup & Presentation",
+      "Problem-Solving & CV Writing",
+      "Communication Skills"
     ],
     proofIds: ["japanese", "softSkills", "commSkills"]
   }

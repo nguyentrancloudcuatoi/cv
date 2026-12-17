@@ -1,35 +1,43 @@
-import { LayoutGrid, Briefcase, FolderGit2, Trophy, Images } from "lucide-react";
+import { FileText, Images, Download } from "lucide-react";
 
 export default function BottomNav({ lang, activeTab, onSelectTab }) {
   const isVi = lang === "vi";
-  const items = [
-    { id: "overview", icon: LayoutGrid, vi: "CV", en: "CV" },
-    { id: "experience", icon: Briefcase, vi: "Kinh nghiệm", en: "Exp" },
-    { id: "projects", icon: FolderGit2, vi: "Dự án", en: "Projects" },
-    { id: "awards", icon: Trophy, vi: "Thành tích", en: "Awards" },
-    { id: "gallery", icon: Images, vi: "Minh chứng", en: "Proofs" }
-  ];
+  const langSuffix = isVi ? "VI" : "EN";
 
   return (
-    <nav className="bottom-nav no-print" aria-label="Mobile App Navigation">
-      {items.map((item) => {
-        const Icon = item.icon;
-        const active = activeTab === item.id;
-        return (
-          <button
-            key={item.id}
-            type="button"
-            className={`bottom-tab ${active ? "active" : ""}`}
-            onClick={() => {
-              onSelectTab(item.id);
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            }}
-          >
-            <Icon size={19} strokeWidth={active ? 2.4 : 1.85} />
-            <span>{isVi ? item.vi : item.en}</span>
-          </button>
-        );
-      })}
+    <nav className="bottom-nav no-print" aria-label="Mobile Navigation">
+      <button
+        type="button"
+        className={`bottom-tab ${activeTab === "cv" ? "active" : ""}`}
+        onClick={() => onSelectTab("cv")}
+      >
+        <FileText size={18} />
+        <span>{isVi ? "Trang CV" : "CV"}</span>
+      </button>
+      <button
+        type="button"
+        className={`bottom-tab ${activeTab === "gallery" ? "active" : ""}`}
+        onClick={() => onSelectTab("gallery")}
+      >
+        <Images size={18} />
+        <span>{isVi ? "Minh chứng" : "Proofs"}</span>
+      </button>
+      <a
+        href={`/cv/Tran-Dai-Nguyen-CV-${langSuffix}.docx`}
+        download
+        className="bottom-tab"
+      >
+        <Download size={18} />
+        <span>DOCX</span>
+      </a>
+      <a
+        href={`/cv/Tran-Dai-Nguyen-CV-${langSuffix}.pdf`}
+        download
+        className="bottom-tab"
+      >
+        <Download size={18} />
+        <span>PDF</span>
+      </a>
     </nav>
   );
 }

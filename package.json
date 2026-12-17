@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "generate:docs": "python scripts/generate_cv_docs.py"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",

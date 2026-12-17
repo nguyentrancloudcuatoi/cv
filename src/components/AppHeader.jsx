@@ -1,4 +1,4 @@
-import { Sun, Moon, Printer } from "lucide-react";
+import { Sun, Moon, Printer, FileText, Images, Download } from "lucide-react";
 import { profile, allCertificatesList } from "../data/cvData";
 
 export default function AppHeader({
@@ -10,17 +10,9 @@ export default function AppHeader({
   onSelectTab
 }) {
   const isVi = lang === "vi";
-  const tabs = [
-    { id: "overview", vi: "Hồ sơ CV", en: "CV Overview" },
-    { id: "experience", vi: "Kinh nghiệm", en: "Experience" },
-    { id: "projects", vi: "Dự án", en: "Projects" },
-    { id: "awards", vi: "Thành tích", en: "Awards" },
-    {
-      id: "gallery",
-      vi: `Minh chứng (${allCertificatesList.length})`,
-      en: `Proofs (${allCertificatesList.length})`
-    }
-  ];
+  const langSuffix = isVi ? "VI" : "EN";
+  const docxHref = `/cv/Tran-Dai-Nguyen-CV-${langSuffix}.docx`;
+  const pdfHref = `/cv/Tran-Dai-Nguyen-CV-${langSuffix}.pdf`;
 
   return (
     <header className="app-header no-print">
@@ -28,26 +20,36 @@ export default function AppHeader({
         <button
           type="button"
           className="brand-btn"
-          onClick={() => onSelectTab("overview")}
+          onClick={() => onSelectTab("cv")}
         >
-          <span className="brand-mark">{profile.monogram}</span>
+          <span className="brand-mark mono">{profile.monogram}</span>
           <span className="brand-text">
             <strong>{profile.name}</strong>
-            <small className="mono">CV · Portfolio</small>
+            <small className="mono">CV · IT / DevOps</small>
           </span>
         </button>
 
-        <nav className="desktop-tabs" aria-label="App views">
-          {tabs.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              className={`tab-pill ${activeTab === t.id ? "active" : ""}`}
-              onClick={() => onSelectTab(t.id)}
-            >
-              {isVi ? t.vi : t.en}
-            </button>
-          ))}
+        <nav className="desktop-tabs" aria-label="CV Views">
+          <button
+            type="button"
+            className={`tab-pill ${activeTab === "cv" ? "active" : ""}`}
+            onClick={() => onSelectTab("cv")}
+          >
+            <FileText size={14} />
+            <span>{isVi ? "Trang CV" : "Resume / CV"}</span>
+          </button>
+          <button
+            type="button"
+            className={`tab-pill ${activeTab === "gallery" ? "active" : ""}`}
+            onClick={() => onSelectTab("gallery")}
+          >
+            <Images size={14} />
+            <span>
+              {isVi
+                ? `Minh chứng (${allCertificatesList.length})`
+                : `Certificates (${allCertificatesList.length})`}
+            </span>
+          </button>
         </nav>
 
         <div className="header-actions">
@@ -63,18 +65,37 @@ export default function AppHeader({
             type="button"
             className="icon-action"
             onClick={onToggleTheme}
-            aria-label="Toggle dark mode"
+            aria-label="Toggle theme"
             title={theme === "dark" ? "Light mode" : "Dark mode"}
           >
             {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
           </button>
+          <a
+            href={docxHref}
+            download
+            className="docx-action"
+            title={isVi ? "Tải bản Word (.docx)" : "Download Word (.docx)"}
+          >
+            <Download size={14} />
+            <span>DOCX</span>
+          </a>
+          <a
+            href={pdfHref}
+            download
+            className="pdf-action"
+            title={isVi ? "Tải bản PDF (.pdf)" : "Download PDF (.pdf)"}
+          >
+            <Download size={14} />
+            <span>PDF</span>
+          </a>
           <button
             type="button"
-            className="pdf-action"
+            className="icon-action"
             onClick={() => window.print()}
+            aria-label={isVi ? "In trang web" : "Print web page"}
+            title={isVi ? "In trực tiếp từ trình duyệt" : "Print from browser"}
           >
             <Printer size={15} />
-            <span>{isVi ? "Xuất PDF" : "Export PDF"}</span>
           </button>
         </div>
       </div>

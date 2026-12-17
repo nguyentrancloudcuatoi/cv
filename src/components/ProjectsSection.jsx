@@ -5,36 +5,29 @@ export default function ProjectsSection({ lang }) {
   const isVi = lang === "vi";
 
   return (
-    <section className="panel">
-      <div className="panel-head">
-        <div className="panel-title-wrap">
-          <span className="panel-icon">
-            <FolderGit2 size={17} />
+    <section className="cv-section">
+      <div className="cv-sec-head with-link">
+        <div className="cv-sec-title-group">
+          <span className="cv-sec-icon">
+            <FolderGit2 size={16} />
           </span>
-          <div>
-            <h2>{isVi ? "Dự án tiêu biểu (GitHub)" : "Featured Projects (GitHub)"}</h2>
-            <p className="panel-sub">
-              {isVi
-                ? "Các sản phẩm nổi bật (Public & Private)"
-                : "Selected Public & Private builds"}
-            </p>
-          </div>
+          <h2>{isVi ? "DỰ ÁN TIÊU BIỂU" : "FEATURED PROJECTS"}</h2>
         </div>
         <a
-          className="panel-link mono"
+          className="cv-sec-link mono no-print"
           href={profile.githubUrl}
           target="_blank"
           rel="noopener noreferrer"
         >
-          @nguyentrancloudcuatoi ↗
+          github.com/nguyentrancloudcuatoi ↗
         </a>
       </div>
 
-      <div className="proj-grid">
+      <div className="cv-proj-grid">
         {projects.map((p) => (
-          <article key={p.title} className="proj-card">
-            <div className="proj-top">
-              <span className={`proj-cat mono ${p.isPrivate ? "is-private" : ""}`}>
+          <article key={p.id || p.title} className="cv-proj-card">
+            <div className="cv-proj-top">
+              <span className={`cv-proj-cat mono ${p.isPrivate ? "is-private" : ""}`}>
                 {isVi ? p.categoryVi : p.categoryEn}
               </span>
               {p.url ? (
@@ -42,29 +35,32 @@ export default function ProjectsSection({ lang }) {
                   href={p.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="proj-ext"
+                  className="cv-proj-ext mono no-print"
                 >
-                  GitHub <ExternalLink size={12} />
+                  GitHub <ExternalLink size={11} />
                 </a>
               ) : (
-                <span className="proj-private-badge mono">
-                  <Lock size={11} />
+                <span className="cv-proj-lock mono">
+                  <Lock size={10} />
                   Private
                 </span>
               )}
             </div>
+
             <h3>{p.title}</h3>
             <p>{isVi ? p.descVi : p.descEn}</p>
-            <div className="tag-list">
+            <div className="cv-proj-tags">
               {p.tags.map((t) => (
-                <span key={t}>{t}</span>
+                <span key={t} className="mono">
+                  {t}
+                </span>
               ))}
             </div>
           </article>
         ))}
       </div>
 
-      <p className="proj-footnote">
+      <p className="cv-proj-note">
         {isVi
           ? "+45 repository Private & Public khác trên GitHub (thanhdoan, PCCC, vatlytrilieu2, momo, TheCardApp, Eduresearch, LandingpageMOU, Quanlychitieu…)."
           : "+45 more Private & Public repositories on GitHub (thanhdoan, PCCC, vatlytrilieu2, momo, TheCardApp, Eduresearch, LandingpageMOU, Quanlychitieu…)."}

@@ -6,7 +6,6 @@ import OverviewSummary from "./components/OverviewSummary";
 import ExperienceSection from "./components/ExperienceSection";
 import ProjectsSection from "./components/ProjectsSection";
 import AwardsSection from "./components/AwardsSection";
-import SkillsSection from "./components/SkillsSection";
 import GallerySection from "./components/GallerySection";
 import LightboxModal from "./components/LightboxModal";
 import { profile } from "./data/cvData";
@@ -17,7 +16,7 @@ export default function App() {
     const saved = localStorage.getItem("cv-theme");
     return saved === "dark" || saved === "light" ? saved : "light";
   });
-  const [activeTab, setActiveTab] = useState("overview");
+  const [activeTab, setActiveTab] = useState("cv");
   const [lightboxState, setLightboxState] = useState({ items: [], idx: null });
 
   useEffect(() => {
@@ -52,6 +51,18 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, []);
 
+  const renderCvSheet = () => (
+    <div className="cv-sheet">
+      <ProfileRail lang={lang} onOpenLightbox={openLightbox} />
+      <div className="cv-main">
+        <OverviewSummary lang={lang} />
+        <ExperienceSection lang={lang} onOpenLightbox={openLightbox} />
+        <ProjectsSection lang={lang} />
+        <AwardsSection lang={lang} onOpenLightbox={openLightbox} />
+      </div>
+    </div>
+  );
+
   return (
     <div className="app-root">
       <AppHeader
@@ -63,49 +74,17 @@ export default function App() {
         onSelectTab={selectTab}
       />
 
-      <main className="workspace-shell">
-        <ProfileRail lang={lang} />
+      <main className="cv-viewport">
+        {activeTab === "cv" && renderCvSheet()}
 
-        <div className="workspace-main">
-          {activeTab === "overview" && (
-            <>
-              <OverviewSummary
-                lang={lang}
-                onJumpToGallery={() => selectTab("gallery")}
-                onJumpToProjects={() => selectTab("projects")}
-              />
-              <ExperienceSection lang={lang} onOpenLightbox={openLightbox} />
-              <ProjectsSection lang={lang} />
-              <AwardsSection lang={lang} onOpenLightbox={openLightbox} />
-              <SkillsSection lang={lang} onOpenLightbox={openLightbox} />
-            </>
-          )}
-
-          {activeTab === "experience" && (
-            <ExperienceSection lang={lang} onOpenLightbox={openLightbox} />
-          )}
-
-          {activeTab === "projects" && <ProjectsSection lang={lang} />}
-
-          {activeTab === "awards" && (
-            <AwardsSection lang={lang} onOpenLightbox={openLightbox} />
-          )}
-
-          {activeTab === "gallery" && (
-            <GallerySection lang={lang} onOpenLightbox={openLightbox} />
-          )}
-
-          {/* Print-only full CV fallback when printing from a focused tab */}
-          {activeTab !== "overview" && (
-            <div className="print-only">
-              <OverviewSummary lang={lang} onJumpToGallery={() => {}} />
-              <ExperienceSection lang={lang} onOpenLightbox={() => {}} />
-              <ProjectsSection lang={lang} />
-              <AwardsSection lang={lang} onOpenLightbox={() => {}} />
-              <SkillsSection lang={lang} onOpenLightbox={() => {}} />
+        {activeTab === "gallery" && (
+          <>
+            <div className="gallery-container no-print">
+              <GallerySection lang={lang} onOpenLightbox={openLightbox} />
             </div>
-          )}
-        </div>
+            <div className="print-only">{renderCvSheet()}</div>
+          </>
+        )}
       </main>
 
       <footer className="app-footer no-print">
