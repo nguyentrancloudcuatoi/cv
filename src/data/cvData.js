@@ -15,6 +15,8 @@ export const profile = {
   phoneDisplay: "0937 623 215",
   facebookUrl: "https://www.facebook.com/dainguyen.2502",
   facebookHandle: "fb.com/dainguyen.2502",
+  linkedinUrl: "https://www.linkedin.com/in/tran-dai-nguyen/",
+  linkedinHandle: "linkedin.com/in/tran-dai-nguyen",
   githubUrl: "https://github.com/nguyentrancloudcuatoi",
   githubHandle: "github.com/nguyentrancloudcuatoi",
   addressVi: "41/19 KP4, P. Trung Dũng, Biên Hòa, Đồng Nai",

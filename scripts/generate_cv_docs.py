@@ -241,6 +241,7 @@ def generate_docx(data: dict, lang: str, avatar_png: Path, out_path: Path) -> No
         ("Email", profile["email"]),
         ("Zalo/Tel", profile["phoneDisplay"]),
         ("GitHub", profile["githubHandle"]),
+        ("LinkedIn", profile["linkedinHandle"]),
         ("Facebook", profile["facebookHandle"]),
         ("DOB" if not is_vi else "Ngày sinh", profile["dob"]),
         ("MSSV", f"{profile['studentId']} · {profile['className']}"),
@@ -785,6 +786,7 @@ def build_pdf_html(data: dict, lang: str, avatar_data_uri: str) -> str:
         <div><strong>Email:</strong> <a href="mailto:{esc(p['email'])}">{esc(p['email'])}</a></div>
         <div><strong>Zalo/Tel:</strong> <a href="tel:{esc(p['phone'])}">{esc(p['phoneDisplay'])}</a></div>
         <div><strong>GitHub:</strong> <a href="{esc(p['githubUrl'])}">{esc(p['githubHandle'])}</a></div>
+        <div><strong>LinkedIn:</strong> <a href="{esc(p['linkedinUrl'])}">{esc(p['linkedinHandle'])}</a></div>
         <div><strong>Facebook:</strong> <a href="{esc(p['facebookUrl'])}">{esc(p['facebookHandle'])}</a></div>
         <div><strong>{"Ngày sinh" if is_vi else "DOB"}:</strong> {esc(p['dob'])}</div>
         <div><strong>MSSV:</strong> <span class="mono">{esc(p['studentId'])} · {esc(p['className'])}</span></div>

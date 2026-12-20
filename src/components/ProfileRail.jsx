@@ -3,6 +3,7 @@ import {
   Mail,
   Phone,
   Github,
+  Linkedin,
   Facebook,
   MapPin,
   Copy,
@@ -103,6 +104,18 @@ export default function ProfileRail({ lang, onOpenLightbox }) {
               className="sidebar-link"
             >
               {profile.githubHandle}
+            </a>
+          </div>
+
+          <div className="sidebar-item">
+            <Linkedin size={14} />
+            <a
+              href={profile.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sidebar-link"
+            >
+              {profile.linkedinHandle}
             </a>
           </div>
 
